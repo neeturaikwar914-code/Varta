@@ -1,16 +1,54 @@
-.gradle/
+# IDE
 .idea/
-*.iml
-*.apk
-*.aar
-build/
-dist/
-bin/
-obj/
-.DS_Store
+.vscode/
 *.swp
 *.swo
 *~
-.env
-*.log
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+
+# Binaries
+*.exe
+*.dll
+*.dylib
+
+# Dependencies
 node_modules/
+venv/
+.env
+.env.local
+.env.*.local
+
+# Android
+*.apk
+*.aar
+*.aab
+local.properties
+
+# Go
+bin/
+*.mod.tidy
+go.sum
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Firebase
+google-services.json
+firebaseConfig.ts
+secrets/
+
+# Temporary files
+.tmp/
+*.tmp
