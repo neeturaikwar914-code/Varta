@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+*.iml
+*.apk
+*.aar
+build/
+dist/
+bin/
+obj/
+.DS_Store
+*.swp
+*.swo
+*~
+.env
+*.log
+node_modules/
